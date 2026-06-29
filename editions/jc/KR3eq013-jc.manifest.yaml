@@ -1,0 +1,172 @@
+canonical_identifier: bkk:krp/KR3eq013/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eq013/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 對山醫話
+  identifiers:
+    krp: KR3eq013
+  tags:
+    kr-categories: KR3eq
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq013.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3eq013_001-jc.yaml, hash: 'sha256:ace5fd38e2dde028a92ddfb295b437b78b4104a12f752a6f0a9d6b7161c13ee6'}
+  - {seq: 2, filename: KR3eq013_002-jc.yaml, hash: 'sha256:1828553ae096abea1129309d3a10011378ac2936c4c789b096a3e163a547d87b'}
+  - {seq: 3, filename: KR3eq013_003-jc.yaml, hash: 'sha256:a6f6b0245a34a255098f1f10ae649c669f15bd8e2bcd3052bbb3dba4da783cd1'}
+  - {seq: 4, filename: KR3eq013_004-jc.yaml, hash: 'sha256:c640eabd9a3e6ee37db2bb6583bcc8d0538c2292b9b7f60a8d88209afbc693f1'}
+  - {seq: 0, filename: KR3eq013_000-jc.yaml, hash: 'sha256:f44c31791b1f73f12b8653aa0b217e31868805972f220183863268124436bc37'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3eq013_001-jc.markers.yaml, hash: 'sha256:761dc1c255c94b89caddd5645388ebfd1f03be9a128ba4242eaef5acabcb734c'}
+  - {seq: 2, role: markers, filename: assets/KR3eq013_002-jc.markers.yaml, hash: 'sha256:7bf78274763e24501ca01daaa2b0ac37ade520acac9c7be559879a91f9b83ac5'}
+  - {seq: 3, role: markers, filename: assets/KR3eq013_003-jc.markers.yaml, hash: 'sha256:92ddeff305507beacf1f349a4cd550365c7fc9b18989633a10c35364956582c1'}
+  - {seq: 4, role: markers, filename: assets/KR3eq013_004-jc.markers.yaml, hash: 'sha256:1d0d23f1f323bb9483ab2b5969e9157b3db50560994d55fdf54677e8a88963c0'}
+  - {seq: 0, role: markers, filename: assets/KR3eq013_000-jc.markers.yaml, hash: 'sha256:9f507baad26fa4093943d9ef158806a8ba474205f705dacbdbb1b491948b4ed5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3eq013_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 3059
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3eq013_jc_002-d3.h1s1
+    span:
+    - body
+    - 0
+    - 4388
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eq013_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 6035
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3eq013_jc_004-d5.h1s1
+    span:
+    - body
+    - 0
+    - 6556
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6.h1s1
+    span:
+    - body
+    - 0
+    - 4598
+  label: 補編
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d6
+    span:
+    - body
+    - 45
+    - 1239
+  label: 徐何辨症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d7
+    span:
+    - body
+    - 1239
+    - 1518
+  label: 李中梓
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d8
+    span:
+    - body
+    - 1518
+    - 1905
+  label: 姚蒙
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d9
+    span:
+    - body
+    - 1905
+    - 2951
+  label: 與袁綺香譚醫
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d10
+    span:
+    - body
+    - 2951
+    - 3304
+  label: 古西醫
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d11
+    span:
+    - body
+    - 3304
+    - 3373
+  label: 電氣治病
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d12
+    span:
+    - body
+    - 3373
+    - 3431
+  label: 聽肺木
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d13
+    span:
+    - body
+    - 3431
+    - 4012
+  label: 戒菸良方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d14
+    span:
+    - body
+    - 4012
+    - 4598
+  label: 聖治丸方論
+  type: section
+  level: 2
+hash: sha256:efd666d9c36bb2b1dd340e30330b5cda8fd159baf948efc4683520f196ae35d3

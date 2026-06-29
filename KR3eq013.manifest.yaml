@@ -1,0 +1,175 @@
+canonical_identifier: bkk:krp/KR3eq013/v1
+canonical_location: https://kanripo.org/bkk/KR3eq013/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 對山醫話
+  identifiers:
+    krp: KR3eq013
+  tags:
+    kr-categories: KR3eq
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq013.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3eq013_001.yaml, hash: 'sha256:35d7cfb0768f14cf7c922856fe3cc7bf68e168ecbfc9421bfebbfcce613fe275'}
+  - {seq: 2, filename: KR3eq013_002.yaml, hash: 'sha256:6447d1bc897220388fe6e968dcdbf2aa2c67e3db72dd5755fd2e50edc474e864'}
+  - {seq: 3, filename: KR3eq013_003.yaml, hash: 'sha256:de8760d98fe1264312925d095a6d24764ecb7d6280f15b8f840e7f8280931ab7'}
+  - {seq: 4, filename: KR3eq013_004.yaml, hash: 'sha256:d91c9ba5d24b6097a389836fc68ac64b42f4fcde2ec2df02117e6ffbbcdc0deb'}
+  - {seq: 0, filename: KR3eq013_000.yaml, hash: 'sha256:a95304f51de9d61572d105cb6c1211c583eabdfc9d22016d20107c22a4f987c4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3eq013_001.markers.yaml, hash: 'sha256:f4c64fa228c5f5e5b66ea5326fcc748a4609668b1e03963ee4684e2228d7ba78'}
+  - {seq: 2, role: markers, filename: assets/KR3eq013_002.markers.yaml, hash: 'sha256:66c4dcfe1494566521bead5d81ce91df6a781f610ff084049bc776a21f15cdac'}
+  - {seq: 3, role: markers, filename: assets/KR3eq013_003.markers.yaml, hash: 'sha256:b7e54e817e60f977a93942c8fb37b86fe8230fae270881aab169ea1a962d8528'}
+  - {seq: 4, role: markers, filename: assets/KR3eq013_004.markers.yaml, hash: 'sha256:2cfd5a0f36fd22ce514363c34d09ebb9586e5b23f7c2e7df86ec64d294d3d71f'}
+  - {seq: 0, role: markers, filename: assets/KR3eq013_000.markers.yaml, hash: 'sha256:251e1ecbb01ccdc2d2d1664b01d00231ca309b6e7f92f2a8b13947876a18ec1e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3eq013_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 3059
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3eq013_jc_002-d3.h1s1
+    span:
+    - body
+    - 0
+    - 4388
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eq013_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 6035
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3eq013_jc_004-d5.h1s1
+    span:
+    - body
+    - 0
+    - 6556
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6.h1s1
+    span:
+    - body
+    - 0
+    - 4598
+  label: 補編
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d6
+    span:
+    - body
+    - 45
+    - 1239
+  label: 徐何辨症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d7
+    span:
+    - body
+    - 1239
+    - 1518
+  label: 李中梓
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d8
+    span:
+    - body
+    - 1518
+    - 1905
+  label: 姚蒙
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d9
+    span:
+    - body
+    - 1905
+    - 2951
+  label: 與袁綺香譚醫
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d10
+    span:
+    - body
+    - 2951
+    - 3304
+  label: 古西醫
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d11
+    span:
+    - body
+    - 3304
+    - 3373
+  label: 電氣治病
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d12
+    span:
+    - body
+    - 3373
+    - 3431
+  label: 聽肺木
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d13
+    span:
+    - body
+    - 3431
+    - 4012
+  label: 戒菸良方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq013_jc_000-d6d14
+    span:
+    - body
+    - 4012
+    - 4598
+  label: 聖治丸方論
+  type: section
+  level: 2
+hash: sha256:c2dff51679c5bbe8c5cc05c79aafe692249d7b3003438a02a15c91829a1e557d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
