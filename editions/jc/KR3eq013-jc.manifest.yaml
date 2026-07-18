@@ -23,11 +23,11 @@ assets:
   - {seq: 4, filename: KR3eq013_004-jc.yaml, hash: 'sha256:c640eabd9a3e6ee37db2bb6583bcc8d0538c2292b9b7f60a8d88209afbc693f1'}
   - {seq: 0, filename: KR3eq013_000-jc.yaml, hash: 'sha256:f44c31791b1f73f12b8653aa0b217e31868805972f220183863268124436bc37'}
   markers:
+  - {seq: 0, role: markers, filename: assets/KR3eq013_000-jc.markers.yaml, hash: 'sha256:960dffc9bcc9d41194c72115f4ee55b18c24860c5ed7ed105321eb4c5e4ff52d'}
   - {seq: 1, role: markers, filename: assets/KR3eq013_001-jc.markers.yaml, hash: 'sha256:761dc1c255c94b89caddd5645388ebfd1f03be9a128ba4242eaef5acabcb734c'}
   - {seq: 2, role: markers, filename: assets/KR3eq013_002-jc.markers.yaml, hash: 'sha256:7bf78274763e24501ca01daaa2b0ac37ade520acac9c7be559879a91f9b83ac5'}
   - {seq: 3, role: markers, filename: assets/KR3eq013_003-jc.markers.yaml, hash: 'sha256:92ddeff305507beacf1f349a4cd550365c7fc9b18989633a10c35364956582c1'}
   - {seq: 4, role: markers, filename: assets/KR3eq013_004-jc.markers.yaml, hash: 'sha256:1d0d23f1f323bb9483ab2b5969e9157b3db50560994d55fdf54677e8a88963c0'}
-  - {seq: 0, role: markers, filename: assets/KR3eq013_000-jc.markers.yaml, hash: 'sha256:9f507baad26fa4093943d9ef158806a8ba474205f705dacbdbb1b491948b4ed5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -169,4 +169,4 @@ table_of_contents:
   label: 聖治丸方論
   type: section
   level: 2
-hash: sha256:efd666d9c36bb2b1dd340e30330b5cda8fd159baf948efc4683520f196ae35d3
+hash: sha256:14161692d5cc4bbd274f346565f824f658e24b91817347f63ef61317b05401fa
